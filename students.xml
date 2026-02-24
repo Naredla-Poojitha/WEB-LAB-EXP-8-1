@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="students.xsl"?>
+
+<Students>
+
+<student>
+    <name>Poojitha</name>
+    <rollno>2023000765</rollno>
+    <department>CSE</department>
+    <phoneno>7671915811</phoneno>
+    <email>pnaredla@gitam.in</email>
+</student>
+
+<student>
+    <name>Bhavya</name>
+    <rollno>2023000815</rollno>
+    <department>CSE</department>
+    <phoneno>9396778910</phoneno>
+    <email>buddanda@gitam.in</email>
+</student>
+
+<student>
+    <name>Hrushi</name>
+    <rollno>2023000760</rollno>
+    <department>CSE</department>
+    <phoneno>7690656410</phoneno>
+    <email>hmerla@gitam.in</email>
+</student>
+
+<student>
+    <name>Vishnu</name>
+    <rollno>2023000788</rollno>
+    <department>CSE</department>
+    <phoneno>8555019810</phoneno>
+    <email>vkaki@gitam.in</email>
+</student>
+
+<student>
+    <name>Nirmal</name>
+    <rollno>2023000474</rollno>
+    <department>CSE-DS</department>
+    <phoneno>9391876910</phoneno>
+    <email>nkacharana@gitam.in</email>
+</student>
+
+<student>
+    <name>Neeraj</name>
+    <rollno>2023000337</rollno>
+    <department>CSE-AIML</department>
+    <phoneno>9345612910</phoneno>
+    <email>ngandu@gitam.in</email>
+</student>
+
+<student>
+    <name>Chandana</name>
+    <rollno>2023006541</rollno>
+    <department>ECE</department>
+    <phoneno>9691856210</phoneno>
+    <email>ckallu@gitam.in</email>
+</student>
+
+<student>
+    <name>Abhinav</name>
+    <rollno>2023000470</rollno>
+    <department>CSE-DS</department>
+    <phoneno>9398241970</phoneno>
+    <email>apaila@gitam.in</email>
+</student>
+
+<student>
+    <name>Mohan Vardhan</name>
+    <rollno>2023000670</rollno>
+    <department>CSE-IOT</department>
+    <phoneno>7971519710</phoneno>
+    <email>mlanka@gitam.in</email>
+</student>
+
+<student>
+    <name>Vivek</name>
+    <rollno>2023000707</rollno>
+    <department>CSE</department>
+    <phoneno>8915618910</phoneno>
+    <email>vsatupalli@gitam.in</email>
+</student>
+
+</Students>
